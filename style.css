@@ -1,0 +1,99 @@
+/* ================= CONFIGURACIÓN GENERAL ================= */
+
+/* Estilo del cuerpo de la página */
+body {
+  font-family: Arial; /* Tipo de letra */
+  margin: 0; /* Elimina espacios exteriores */
+  background-color: #f5f5f5; /* Fondo suave */
+}
+
+
+/* ================= ENCABEZADO ================= */
+
+header {
+  background-color: #333; /* Color oscuro */
+  color: white; /* Texto blanco */
+  padding: 20px; /* Espacio interno */
+  text-align: center; /* Centrar texto */
+}
+
+
+/* ================= MENÚ DE NAVEGACIÓN ================= */
+
+/* Contenedor del menú */
+nav ul {
+  display: flex; /* Coloca los elementos en fila */
+  list-style: none; /* Quita los puntos de la lista */
+  background-color: #6f42c1; /* Color morado bonito */
+  padding: 10px;
+  margin: 0;
+  justify-content: center; /* Centra el menú */
+}
+
+/* Cada opción del menú */
+nav ul li {
+  margin: 0 15px; /* Espacio entre opciones */
+}
+
+/* Links del menú */
+nav ul li a {
+  color: white; /* Texto blanco */
+  text-decoration: none; /* Quita el subrayado */
+  font-weight: bold; /* Texto más fuerte */
+  transition: 0.3s; /* Animación suave */
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+nav ul li a:hover {
+  color: #ffd700; /* Amarillo */
+  transform: scale(1.1); /* Crece un poco */
+}
+
+
+/* ================= SECCIONES ================= */
+
+section {
+  padding: 20px; /* Espacio interno */
+  margin: 20px; /* Separación entre secciones */
+  background-color: white; /* Fondo blanco */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+
+/* ================= IMÁGENES ================= */
+
+img {
+  max-width: 100%; /* Se adapta al tamaño */
+  border-radius: 10px; /* Bordes redondeados */
+  margin-top: 10px;
+}
+
+
+/* ================= BOTONES ================= */
+
+button {
+  background-color: #6f42c1; /* Color base */
+  color: white; /* Texto */
+  border: none; /* Sin borde */
+  padding: 10px 15px; /* Tamaño */
+  border-radius: 5px; /* Bordes suaves */
+  cursor: pointer; /* Manito al pasar */
+  transition: 0.3s;
+}
+
+/* EFECTO HOVER BOTÓN */
+button:hover {
+  background-color: black;
+  color: white;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

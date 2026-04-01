@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica de la página -->
+    <meta charset="UTF-8"> <!-- Permite usar tildes y ñ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace la página responsive -->
+    
+    <!-- Título que aparece en la pestaña -->
+    <title>Emprendedores</title>
+
+    <!-- Bootstrap (para estilos listos) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu archivo CSS propio -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header class="bg-dark text-white text-center p-3">
+        <!-- Título principal de la página -->
+        <h1>Emprendedores</h1>
+    </header>
+
+    <!-- ================= MENÚ DE NAVEGACIÓN ================= -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+
+            <!-- Logo o nombre -->
+            <a class="navbar-brand" href="#">Inicio</a>
+
+            <!-- Opciones del menú -->
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contacto</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- ================= CONTENIDO PRINCIPAL ================= -->
+    <main class="container mt-4">
+
+        <!-- ===== SECCIÓN BIENVENIDA ===== -->
+        <section class="text-center">
+            <h2>Bienvenidos</h2>
+
+            <!-- Texto de presentación -->
+            <p>Somos una organización que ofrece soluciones a todo tipo de emprendedores</p>
+
+            <!-- Imagen -->
+            <img src="https://www.inc.cl/wp-content/uploads/2018/09/3.jpg" 
+                 class="img-fluid" 
+                 alt="Imagen de emprendedores">
+        </section>
+
+        <!-- ===== SECCIÓN SERVICIOS ===== -->
+        <section class="mt-5">
+            <h2>Servicios</h2>
+
+            <!-- Contenedor en filas -->
+            <div class="row">
+
+                <!-- SERVICIO 1 -->
+                <div class="col-md-4">
+                    <h3>Asesorías en contabilidad</h3>
+                    <p>Tenemos los mejores contadores para ayudarte</p>
+                </div>
+
+                <!-- SERVICIO 2 -->
+                <div class="col-md-4">
+                    <h3>Asesorías en logística</h3>
+                    <p>Te ayudamos a ubicar tu emprendimiento</p>
+                </div>
+
+                <!-- SERVICIO 3 -->
+                <div class="col-md-4">
+                    <h3>Asesoría legal</h3>
+                    <p>Abogados expertos para apoyarte</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN CONTACTO ===== -->
+        <section class="mt-5">
+            <h2>Contáctanos</h2>
+
+            <!-- Formulario -->
+            <form>
+
+                <!-- CAMPO NOMBRE -->
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <!-- CAMPO EMAIL -->
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control">
+                </div>
+
+                <!-- BOTÓN -->
+                <button class="btn btn-primary">
+                    Enviar
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer class="bg-dark text-white text-center p-3 mt-4">
+        <p>Abril-2026 - Emprendedores</p>
+    </footer>
+
+</body>
+</html>
